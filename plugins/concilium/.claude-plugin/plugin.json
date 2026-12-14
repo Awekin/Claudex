@@ -1,0 +1,8 @@
+{
+  "name": "concilium",
+  "version": "0.1.0",
+  "description": "Convene a council of models: Codex and Antigravity models answer the same question independently and in parallel, Claude chairs, checks their claims and gives one decision.",
+  "author": {
+    "name": "Awekin"
+  }
+}
